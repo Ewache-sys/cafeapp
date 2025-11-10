@@ -1,0 +1,15 @@
+FCM Service is disabled until Firebase is configured.
+
+To enable Firebase Cloud Messaging:
+
+1. Add your google-services.json file to app/ directory
+2. Uncomment Firebase dependencies in app/build.gradle:
+   - implementation platform('com.google.firebase:firebase-bom:32.0.0')
+   - implementation 'com.google.firebase:firebase-messaging-ktx'
+3. Add plugin in app/build.gradle:
+   - id 'com.google.gms.google-services'
+4. Uncomment FCMService in AndroidManifest.xml
+5. Rename this file from FCMService_DISABLED.txt to FCMService.kt
+
+For now, the app works without FCM and uses local notifications.
+

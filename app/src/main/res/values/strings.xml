@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Café Unique</string>
+    <string name="app_tagline">Your favorite coffee, delivered fresh</string>
+    <string name="app_logo">App Logo</string>
+    <string name="app_version">Version 1.0.0</string>
+    <string name="welcome_message">Welcome Back!</string>
+    <string name="login_subtitle">Choose how you\'d like to continue</string>
+    
+    <!-- Main Screen -->
+    <string name="welcome_title">Café Mobile App</string>
+    <string name="welcome_subtitle">Welcome! Please select login type</string>
+    <string name="customer_login_btn">Customer Login</string>
+    <string name="customer_login_button">Customer Login</string>
+    <string name="admin_login_button">Admin Login</string>
+    <string name="admin_login_btn">Admin Login</string>
+    
+    <!-- Customer Login -->
+    <string name="customer_login_title">Customer Login</string>
+    <string name="customer_login_subtitle">Welcome back!</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_btn">Login</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="register_btn">Register</string>
+    
+    <!-- Customer Register -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join us today!</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_hint">Email Address</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="username_register_hint">Username (min 4 characters)</string>
+    <string name="password_register_hint">Password (min 6 characters)</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="login_link">Login</string>
+    
+    <!-- Admin Login -->
+    <string name="admin_login_title">Admin Login</string>
+    <string name="admin_login_subtitle">Management Portal</string>
+    <string name="admin_username_hint">Admin Username</string>
+    <string name="admin_password_hint">Admin Password</string>
+    <string name="admin_login_btn_text">Login as Admin</string>
+    <string name="default_credentials_title">📌 Default Admin Credentials:</string>
+    <string name="default_username">Username: admin</string>
+    <string name="default_password">Password: admin123</string>
+    <string name="back_to_customer">← Back to Customer Login</string>
+    <string name="back">Back</string>
+    <string name="product_image">Product Image</string>
+    <string name="remove">Remove</string>
+    <string name="increase">Increase</string>
+    <string name="decrease">Decrease</string>
+    <string name="shopping_cart">Shopping Cart</string>
+    <string name="empty_cart">Empty Cart</string>
+    <string name="empty_cart_message">Your cart is empty</string>
+    <string name="empty_cart_subtitle">Add some delicious items to get started!</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="place_order">Place Order</string>
+    
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard_title">Admin Dashboard</string>
+    <string name="manage_products">Manage Products</string>
+    <string name="manage_orders">Manage Orders</string>
+    <string name="view_feedback">View Feedback</string>
+    <string name="send_notification">Send Notification</string>
+    
+    <!-- Customer Menu -->
+    <string name="menu_title">Menu</string>
+    <string name="search_products">Search products...</string>
+    <string name="category_all">All</string>
+    <string name="category_drinks">Drinks</string>
+    <string name="category_cakes">Cakes</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="new_product">New</string>
+    
+    <!-- Cart -->
+    <string name="cart_title">Shopping Cart</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="total_label">Total:</string>
+    <string name="place_order_btn">Place Order</string>
+    
+    <!-- Order Confirmation -->
+    <string name="order_confirmation_title">Order Confirmed</string>
+    <string name="order_placed_success">Your order has been placed successfully!</string>
+    <string name="back_to_menu">Back to Menu</string>
+    
+    <!-- Feedback -->
+    <string name="feedback_title">Share Your Feedback</string>
+    <string name="rating_label">Rate your experience</string>
+    <string name="feedback_hint">Tell us what you think...</string>
+    <string name="submit_feedback">Submit Feedback</string>
+    
+    <!-- Notifications -->
+    <string name="notifications_title">Notifications</string>
+    <string name="no_notifications">No notifications yet</string>
+    
+    <!-- Order History -->
+    <string name="order_history_title">Order History</string>
+    <string name="no_orders">No orders yet</string>
+    
+    <!-- Menu Items -->
+    <string name="menu_cart">Cart</string>
+    <string name="menu_notifications">Notifications</string>
+    <string name="menu_feedback">Feedback</string>
+    <string name="menu_order_history">Order History</string>
+    <string name="menu_logout">Logout</string>
+    
+    <!-- Common -->
+    <string name="version">Version 1.0</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error occurred</string>
+    <string name="success">Success</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="update">Update</string>
+    <string name="save">Save</string>
+</resources>
